@@ -30,6 +30,16 @@ cv:
           - "**Ongoing Coursework:** Introduction to Embedded and Cyber-Physical Systems,
             Dynamics and Control of Autonomous Flight, Robotic Locomotion"
     Publications and Preprints:
+      - title: "Cléo: From Robot-Use To Robot-Dev Agents"
+        url: https://cleo.blog/
+        summary: Junyi Zhang<sup>∗</sup>, Wenli Xiao<sup>∗</sup>, Zihan Wang<sup>∗</sup>,
+          Jiaxin Ge<sup>∗</sup>, **Chuyao Fu**<sup>+</sup>, Haozhe Jiang<sup>+</sup>,
+          Ken Zheng, Shaofeng Yin, Xiuyu Li, Pieter Abbeel, Guanya Shi, Trevor Darrell,
+          Angjoo Kanazawa, Haiwen Feng
+        publisher: Technical Blog, 2026
+        links:
+          - label: Website
+            url: https://cleo.blog/
       - title: "Token-World: World Modeling in Vision-Language Model Token Space for
           Robot Manipulation"
         url: https://arxiv.org/abs/2610.00575
@@ -50,13 +60,6 @@ cv:
         summary: "**Chuyao Fu**, Shengzhe Gan, Zhuoli Ouyang, Yuhan Rui, Xiaowei Chi,
           Sirui Han, Jiankun Wang, Hong Zhang"
         publisher: GigaBrain Challenge @ CVPR 2026
-      - title: "AxisField-GS: Feed-Forward Articulation Recovery from Single-State Semantic
-          Gaussian Assets"
-        url: https://chuyaofu.github.io/assets/pdf/axisfield_gs.pdf
-        summary: Shengzhe Gan<sup>*</sup>, **Chuyao Fu**<sup>*</sup>, Yugong Wang, Guangcheng
-          Chen, Hong Zhang
-        publisher: Submitted to ICASSP 2027
-        contribution: "* Equal contribution"
       - title: "Mask World Model: Predicting What Matters for Robust Robot Policy Learning"
         url: https://arxiv.org/abs/2604.19683
         summary: Yunfan Lou, Xiaowei Chi, Xiaojie Zhang, Zezhong Qian, Chengxuan Li,
@@ -69,24 +72,25 @@ cv:
           Cheng-Ching Tseng, Kuangzhi Ge, Shengjie Gao, Yike Guo, Sirui Han, Shanghang
           Zhang
         publisher: Submitted to ICLR 2027 (all reviewers recommend acceptance)
+        url: https://tower-benchmark.com/
+        links:
+          - label: Website
+            url: https://tower-benchmark.com/
     Research Experience:
-      - position: "Cléo: Agentic Demonstrations for Robot Learning"
+      - position: "Cléo: From Robot-Use To Robot-Dev Agents"
         company: Berkeley Artificial Intelligence Research, UC Berkeley
         start_date: Oct. 2026
         end_date: Present
         summary: "Supervisor: Prof. Trevor Darrell"
         highlights:
-          - "**Problem:** Human teleoperation limits imitation learning to skills and
-            robot embodiments that humans can readily demonstrate. Can robots learn coordination
-            skills beyond human embodiment?"
-          - "**My Contribution:** Developed the six-arm manipulation system end-to-end,
-            from hardware construction and real-to-sim reconstruction to agent-generated
-            demonstration collection, VLA training, and real-time policy deployment. Resolved
-            observation–proprioception synchronization and inference latency issues in
-            high-speed closed-loop execution."
-          - "**Result:** Achieved autonomous six-arm coordination for sorting and stacking
-            cups across diverse initial configurations, using thousands of simulation-generated
-            trajectories and zero human demonstrations."
+          - "**Problem:** Can we combine the generality of coding agents with the speed,
+            precision, and reactivity of learned robot policies?"
+          - "**My Contribution:** Built the six-arm system end-to-end, from hardware assembly
+            and real-to-sim reconstruction to agent-generated demonstrations, VLA training,
+            and high-speed, low-latency closed-loop deployment."
+          - "**Result:** Achieved collision-free six-arm cup sorting and stacking across
+            diverse initial layouts, using thousands of simulated trajectories and zero
+            human demonstrations."
         url: https://cleo.blog/
       - position: Token-World
         company: HMI Lab, School of Computer Science, Peking University
