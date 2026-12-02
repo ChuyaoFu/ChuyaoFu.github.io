@@ -1,8 +1,8 @@
+---
 cv:
-  name: Chuyao Fu (Troy)
-  email: fucy2023@berkeley.edu
+  name: Chuyao Fu
+  email: z9054244@gmail.com
   website: https://chuyaofu.github.io/
-
   social_networks:
     - network: GitHub
       username: ChuyaoFu
@@ -10,173 +10,227 @@ cv:
     - network: Google Scholar
       username: Chuyao Fu
       url: https://scholar.google.com/citations?user=nz-evSgAAAAJ&hl=zh-CN
-
   sections:
     Education:
       - institution: Southern University of Science and Technology (SUSTech)
-        studyType: B.Eng. in Electronic Information Engineering
+        studyType: B.Eng. in Information Engineering
         start_date: Sep. 2023
         end_date: Jun. 2027
+        summary: "GPA: 3.90/4.00 · Rank: 3/48"
         highlights:
-          - "GPA: 3.90/4.00 · Rank: 3/46"
-          - "**Selected Coursework:** Data Structures and Algorithm Analysis, Probability and Statistics, Machine Learning, Robotic Motion and Control, Digital Signal Processing, Signals and Systems, Analog Circuits, Digital Circuits"
-
+          - "**Selected Coursework:** Robot Perception and Intelligence, Robotic Motion
+            and Control, AI and Machine Learning, Reinforcement Learning for Humanoids,
+            Analog/Digital Circuits, Microprocessors and Microsystems, Signals and Systems,
+            Digital Signal Processing"
       - institution: University of California, Berkeley
         studyType: Visiting Student
         start_date: Aug. 2026
         end_date: Dec. 2026
-
+        highlights:
+          - "**Ongoing Coursework:** Introduction to Embedded and Cyber-Physical Systems,
+            Dynamics and Control of Autonomous Flight, Robotic Locomotion"
+    Publications and Preprints:
+      - title: "Token-World: World Modeling in Vision-Language Model Token Space for
+          Robot Manipulation"
+        url: https://arxiv.org/abs/2610.00575
+        summary: "**Chuyao Fu**<sup>*</sup>, Xiaowei Chi<sup>*</sup>, Yuhan Rui, Yu-Kai
+          Wang, Zezhong Qian, Xiaojie Zhang, Yunfan Lou, Kevin Zhang, Kuangzhi Ge, Chak
+          Wing Mak, Zhi Yang Chen, Athena Zhuoming Zhong, Hongyang Cheng, Haoran Li,
+          Yike Guo, Sirui Han, Shanghang Zhang"
+        publisher: Submitted to ICRA 2027
+        contribution: "* Equal contribution"
+        links:
+          - label: Paper
+            url: https://arxiv.org/abs/2610.00575
+          - label: Website
+            url: https://chuyaofu.github.io/Token-World/
+      - title: "ProDrive: Proactive Planning for Autonomous Driving via Ego-Environment
+          Co-Evolution"
+        url: https://arxiv.org/abs/2604.25329
+        summary: "**Chuyao Fu**, Shengzhe Gan, Zhuoli Ouyang, Yuhan Rui, Xiaowei Chi,
+          Sirui Han, Jiankun Wang, Hong Zhang"
+        publisher: GigaBrain Challenge @ CVPR 2026
+      - title: "AxisField-GS: Feed-Forward Articulation Recovery from Single-State Semantic
+          Gaussian Assets"
+        url: https://chuyaofu.github.io/assets/pdf/axisfield_gs.pdf
+        summary: Shengzhe Gan<sup>*</sup>, **Chuyao Fu**<sup>*</sup>, Yugong Wang, Guangcheng
+          Chen, Hong Zhang
+        publisher: Submitted to ICASSP 2027
+        contribution: "* Equal contribution"
+      - title: "Mask World Model: Predicting What Matters for Robust Robot Policy Learning"
+        url: https://arxiv.org/abs/2604.19683
+        summary: Yunfan Lou, Xiaowei Chi, Xiaojie Zhang, Zezhong Qian, Chengxuan Li,
+          Rongyu Zhang, Yaoxu Lyu, Guoyu Song, **Chuyao Fu**, Haoxuan Xu, Pengwei Wang,
+          Shanghang Zhang
+        publisher: ICML 2026
+      - title: "TOWER: Benchmarking Bimanual Manipulation across Simulation and Reality"
+        summary: Chak-Wing Mak, Zewen Yang, Xiaojie Zhang, Guanyu Zhu, Yuhan Rui, Yu-Kai
+          Wang, Zijie Nie, Kai Tang, Kevin Zhang, Xiaowei Chi, Wu Yinyu, **Chuyao Fu**,
+          Cheng-Ching Tseng, Kuangzhi Ge, Shengjie Gao, Yike Guo, Sirui Han, Shanghang
+          Zhang
+        publisher: Submitted to ICLR 2027 (all reviewers recommend acceptance)
     Research Experience:
-      - company: HMI Lab, School of Computer Science, Peking University
-        position: Undergraduate Researcher
-        start_date: Jun. 2025
+      - position: "Cléo: Agentic Demonstrations for Robot Learning"
+        company: Berkeley Artificial Intelligence Research, UC Berkeley
+        start_date: Oct. 2026
         end_date: Present
+        summary: "Supervisor: Prof. Trevor Darrell"
+        highlights:
+          - "**Problem:** Human teleoperation limits imitation learning to skills and
+            robot embodiments that humans can readily demonstrate. Can robots learn coordination
+            skills beyond human embodiment?"
+          - "**My Contribution:** Developed the six-arm manipulation system end-to-end,
+            from hardware construction and real-to-sim reconstruction to agent-generated
+            demonstration collection, VLA training, and real-time policy deployment. Resolved
+            observation–proprioception synchronization and inference latency issues in
+            high-speed closed-loop execution."
+          - "**Result:** Achieved autonomous six-arm coordination for sorting and stacking
+            cups across diverse initial configurations, using thousands of simulation-generated
+            trajectories and zero human demonstrations."
+        url: https://cleo.blog/
+      - position: Token-World
+        company: HMI Lab, School of Computer Science, Peking University
+        start_date: Nov. 2025
+        end_date: Sep. 2026
         summary: "Supervisor: Prof. Shanghang Zhang"
         highlights:
-          - "Leading **Token-World**, a policy-oriented world model that predicts action-conditioned dynamics directly in compact VLM visual-token space, avoiding intermediate RGB reconstruction and reducing simulator step time to 0.359 s."
-          - "Leading **VA-CLIP**, a reference-free verifier that learns action-video compatibility to evaluate and select embodied world-model rollouts."
-          - "Contributed to **LJM**, an action-conditioned world model that predicts robot-environment interaction latents before generating future videos."
-          - "First author on both manuscripts; responsible for problem formulation, method design, experiments, and manuscript preparation."
-
-      - company: Robotics and Computer Vision Lab, SUSTech
-        position: Undergraduate Researcher
-        start_date: Sep. 2024
-        end_date: Present
-        summary: "Supervisors: Prof. Hong Zhang and Prof. Max Q.-H. Meng"
+          - "**Problem:** Can world models and vision-language-action models be unified
+            in a shared representation space for efficient and reliable closed-loop robot
+            simulation?"
+          - "**My Contribution:** Developed a world model that operates directly in compact
+            VLM token space, compressing Qwen3-VL visual tokens with a learned S-VAE,
+            modeling action-conditioned dynamics with a spatiotemporal Transformer, and
+            training it with diffusion forcing and flow matching."
+          - "**Result:** Outperformed WorldGym, IRASim, and Ctrl-World, reaching lower
+            latency (0.359 s/step) and higher reliability (r = 0.794 vs. 0.583 for Ctrl-World)."
+      - position: ProDrive
+        company: Rπ Lab and RCV Lab, SUSTech
+        start_date: Dec. 2025
+        end_date: Mar. 2026
+        summary: "Supervisors: Prof. Max Q.-H. Meng and Prof. Hong Zhang"
         highlights:
-          - "Proposed **ProDrive**, a proactive autonomous-driving framework that jointly trains a planner and a BEV world model through ego-environment co-evolution; first author and lead researcher."
-          - "Co-led **AxisField-GS**, a feed-forward articulation-recovery framework that predicts dense Gaussian-level motion fields and recovers revolute joint axes from single-state semantic 3DGS assets; co-first author."
-
-    Selected Publications and Manuscripts:
-      - title: "ProDrive: Proactive Planning for Autonomous Driving via Ego-Environment Co-Evolution"
-        url: https://arxiv.org/pdf/2604.25329
-        summary: "**Chuyao Fu**, Shengzhe Gan, Zhuoli Ouyang, Yuhan Rui, Xiaowei Chi, Sirui Han, Jiankun Wang, Hong Zhang"
-        publisher: CVPR 2026 GigaBrain Challenge Workshop
-
-      - title: Learning Action-Video Compatibility as a Reference-Free Verifier for Embodied World Models
-        url: https://chuyaofu.github.io/assets/pdf/va_clip.pdf
-        summary: "**Chuyao Fu**, Xiaojie Zhang, Xiaowei Chi, Rongyu Zhang, Yuhan Rui, Jiajun Cao, Yike Guo, Sirui Han, Shanghang Zhang"
-        publisher: Under review
-
-      - title: "Token-World: Compact VLM Representations for Policy-Oriented World Modeling"
-        url: https://chuyaofu.github.io/assets/pdf/token_world.pdf
-        summary: "**Chuyao Fu**, Xiaowei Chi, Yuhan Rui, Yu-Kai Wang, Zezhong Qian, Xiaojie Zhang, Yunfan Lou, Kevin Zhang, Kuangzhi Ge, Chak Wing Mak, Zhi Yang Chen, Athena Zhuoming Zhong, Hongyang Cheng, Haoran Li, Yike Guo, Sirui Han, Shanghang Zhang"
-        publisher: Submitted to ICRA 2027
-
-      - title: "AxisField-GS: Feed-Forward Articulation Recovery from Single-State Semantic Gaussian Assets"
-        url: https://chuyaofu.github.io/assets/pdf/axisfield_gs.pdf
-        summary: "Shengzhe Gan<sup>*</sup>, **Chuyao Fu**<sup>*</sup>, Yugong Wang, Guangcheng Chen, Hong Zhang. <sup>*</sup>Equal contribution"
-        publisher: Under review
-
-      - title: "Mask World Model: Predicting What Matters for Robust Robot Policy Learning"
-        url: https://arxiv.org/pdf/2604.19683
-        summary: "Yunfan Lou, Xiaowei Chi, Xiaojie Zhang, Zezhong Qian, Chengxuan Li, Rongyu Zhang, Yaoxu Lyu, Guoyu Song, **Chuyao Fu**, Haoxuan Xu, Pengwei Wang, Shanghang Zhang"
-        publisher: ICML 2026
-
-      - title: "EchoArena: Mutual Benchmarking of World Models and VLA Policies"
-        url: https://openaccess.thecvf.com/content/CVPR2026W/GigaBrainChallenge/papers/Wang_EchoArena_Learning_World_Models_for_Reliable_VLA_Policy_Evaluation_CVPRW_2026_paper.pdf
-        summary: "Yu-Kai Wang, Kevin Zhang, Xiaowei Chi, Tianxing Chen, Siqiao Huang, **Chuyao Fu**, Tiecheng Guo, Peidong Jia, Yan Qin, Kuangzhi Ge, Siyuan Qian, Weishi Mi, Zezhong Qian, Jiajun Li, Qingpo Wuwu, Shanghang Zhang, Jian Tang"
-        publisher: CVPR 2026 GigaBrain Challenge Workshop
-
-      - title: "FORCE: Efficient VLA Reinforcement Fine-Tuning via Value-Calibrated Warm-up and Self-Distillation"
-        url: https://arxiv.org/pdf/2606.26006
-        summary: "Shuyi Zhang, Yunfan Lou, Hongyang Cheng, Yichen Guo, **Chuyao Fu**, Yaoxu Lyu, Xiaojie Zhang, Haoran Li, Pengwei Wang, Zhongyuan Wang, Shanghang Zhang"
-        publisher: arXiv preprint, 2026
-
-      - title: "LJM: A Latent Joint-conditional Model for Action-Conditioned Embodied World Model"
-        url: https://chuyaofu.github.io/assets/pdf/ljm.pdf
-        summary: "Kuangzhi Ge, Yu-Kai Wang, Yuhan Rui, Xiaojie Zhang, Hao Chen, Jiaming Liu, **Chuyao Fu**, Zhi Yang Chen, Tianze Zhou, Zhuoqun Wu, Athend Zhuoming Zhong, Chak-Wing Mak, Kevin Zhang, Xiaowei Chi, Shanghang Zhang, Sirui Han"
-        publisher: Under review
-
-    Industry Experience:
-      - company: Muka Robotics
-        position: Research Intern
-        location: Beijing
+          - "**Problem:** Existing world-model-based driving methods mainly evaluate imagined
+            futures rather than directly guide trajectory generation."
+          - "**My Contribution:** Developed an autonomous driving framework that couples
+            a query-centric planner with a BEV world model, using trajectory-conditioned
+            future rollouts and gradient feedback to directly shape trajectory generation."
+          - "**Result:** Achieved 86.6 PDMS on NAVSIM v1, outperforming strong reactive,
+            reranking, and world-model-based driving baselines; presented at GigaBrain
+            Challenge @ CVPR 2026."
+      - position: Human-Robot Curling System
+        company: Muka Robotics
         start_date: Jul. 2026
-        end_date: Present
+        end_date: Aug. 2026
+        summary: Demo Project
         highlights:
-          - "Developing representation learning techniques and data cleaning pipeline for foundational world-action-model pretraining."
-          - "Built a physical world model demo in which a robot observes, predicts, and plays tabletop curling against a human."
-
+          - "**Problem:** Real-world curling dynamics are difficult to calibrate from
+            simulation due to variations in friction and surface geometry, while pixel-level
+            prediction is unnecessarily complex for a rigid-body system whose task-relevant
+            state can be represented compactly by stone coordinates."
+          - "**My Contribution:** Developed an end-to-end model-based robotic system that
+            extracts calibrated stone coordinates from dual RGB cameras, predicts multi-stone
+            trajectories for candidate shots with a lightweight GNN, and plans by evaluating
+            predicted outcomes before executing the best action on a 6-DoF tabletop robot."
+          - "**Result:** Achieved a 70% win rate against human players during deployment
+            at the 2026 World Robot Conference, with the full perception-to-action pipeline
+            running in 4–5 s on CPU."
+      - position: AxisField-GS
+        company: RCV Lab, SUSTech
+        start_date: Apr. 2026
+        end_date: Jul. 2026
+        summary: "Supervisor: Prof. Hong Zhang"
+        highlights:
+          - "**Problem:** Recovering articulation from a single static 3D asset is ambiguous
+            without observed motion, especially for localizing the hinge from broad movable
+            regions."
+          - "**My Contribution:** Developed a feed-forward model that predicts dense axis
+            offsets, local directions, and movable confidence, then aggregates them via
+            self-consistent geometric voting to recover the revolute axis."
+          - "**Result:** Achieved 0.063 axis distance, 2.43° angular error, and 0.864
+            movable IoU on 632 unseen assets, reducing axis error by 55.8% over a jointly
+            trained global regression head."
+    Research Internships:
       - company: XtalPi
         position: Research Intern, Future Chemistry Department
         location: Shenzhen
         start_date: Mar. 2026
         end_date: Apr. 2026
         highlights:
-          - "Trained and deployed VLA policies, including LingBot-VLA, π0, and π0.5, for robot manipulation in laboratory-automation settings."
-          - "Integrated perception, policy inference, and control on real robot platforms; conducted iterative evaluation and ablations to diagnose deployment failures."
-
-    Selected Projects:
-      - company: Open-Source Literature Curation
-        position: Awesome Representation for World Models
-        url: https://github.com/ChuyaoFu/Awesome-Representation-for-World-Models
-        start_date: Aug. 2026
-        end_date: Present
-        summary: Project Lead
+          - "**VLA Training & Deployment:** Trained and deployed VLA policies, including
+            LingBot-VLA, π₀, and π₀.₅, for robot manipulation in laboratory-automation
+            settings."
+          - "**Real-Robot Evaluation:** Integrated perception, policy inference, and control
+            on real robot platforms; conducted iterative evaluation and ablations to diagnose
+            deployment failures."
+      - company: Muka Robotics
+        position: Research Intern
+        location: Beijing
+        start_date: Jul. 2026
+        end_date: Sep. 2026
         highlights:
-          - "Currently lead a collaborative survey of representations for world models, coordinating lab members to curate literature around state and transition representations."
-          - "Designed a Cloudflare-based webpage workflow spanning literature review, taxonomy-based classification, and pull-request review for multi-contributor maintenance."
-
-      - company: Open-Source VLA Model
-        position: "RoboBrain-X0: Cross-Embodiment Vision-Language-Action Model"
-        url: https://github.com/FlagOpen/RoboBrain-X0
-        start_date: Jun. 2025
-        end_date: Sep. 2025
-        summary: Contributor
-        highlights:
-          - "Contributed to **RoboBrain-X0**, a unified VLA model for cross-embodiment action generation that supports heterogeneous robot platforms through a shared action-token representation."
-          - "Focused on the data pipeline, processing AgiBot-World and DROID with action normalization, tokenization, and structured conversion for large-scale VLA pretraining."
-
+          - "**World-Model Pretraining:** Developed representation learning techniques
+            and data cleaning pipelines for large-scale world-action-model pretraining.
+            [Awesome Representation for World Models](https://github.com/ChuyaoFu/Awesome-Representation-for-World-Models)"
+          - "**World-Model Robotic System:** Built a physical world-model system in which
+            a robot observes, predicts, and plays tabletop curling against a human. [Video](https://youtu.be/b3DVusRnuB4?si=IEDcWOm3ywOeAHmK)"
+    Honors and Awards:
+      - title: Project Lead, Guangdong Provincial Undergraduate Research Program and
+          SUSTech Undergraduate Innovation Project
+        date: "2026"
+        awarder: RMB 20,000 funding each
+      - title: First Prize, Outstanding Student Award
+        date: Sep. 2025
+        awarder: SUSTech (top 5%; RMB 5,000 scholarship)
+      - title: Third Prize, Outstanding Student Award
+        date: Sep. 2024
+        awarder: SUSTech (top 25%; RMB 1,000 scholarship)
+      - title: First-Class Admission Scholarship
+        date: Sep. 2023
+        awarder: SUSTech (top 10%; RMB 50,000 scholarship)
+      - title: Gold Medal, Chinese Chemistry Olympiad
+        date: Nov. 2022
+        awarder: Chinese Chemical Society (top 150 nationwide)
+    Skills:
+      - name: Mechanical
+        keywords:
+          - 3D Modeling
+          - 3D Printing
+          - Mechanical Assembly
+      - name: Electrical
+        keywords:
+          - Soldering
+          - Circuit Board Design
+          - Signal Processing
+          - Sensors
+      - name: Programming
+        keywords:
+          - Python
+          - C++
+          - MATLAB
+          - PyTorch
+          - JAX
+      - name: Robotics
+        keywords:
+          - ROS
+          - MuJoCo
+          - Isaac Gym
+          - Camera Calibration
+          - Real-Robot Experience (Franka Research 3, AgileX, Astribot S1)
     Leadership and Service:
       - company: Class Committee
         position: Class Leader, Class 2303
         start_date: "2024"
         end_date: "2025"
         highlights:
-          - "Led class operations and activities, including event planning, logistics coordination, routine administration, and award application materials; the class received honors including *Excellent Undergraduate Academic Style*, *Best Sports Team*, and *Best Popularity Class*."
-
+          - Led class operations and activities, including event planning, logistics coordination,
+            routine administration, and award application materials; the class received
+            honors including *Excellent Undergraduate Academic Style*, *Best Sports Team*,
+            and *Best Popularity Class*.
       - company: Student Organization
         position: House Division Lead, Street Dance Club
         start_date: "2024"
         end_date: "2025"
         highlights:
-          - "Led the House division by coordinating weekly training with instructors and organizing two campus street dance performances, including rehearsal planning and member coordination."
-
-    Honors and Awards:
-      - title: First Prize, Outstanding Student Award
-        date: Sep. 2025
-        awarder: SUSTech (top 5%; RMB 5,000 scholarship)
-
-      - title: Third Prize, Outstanding Student Award
-        date: Sep. 2024
-        awarder: SUSTech (top 25%; RMB 1,000 scholarship)
-
-      - title: First-Class Admission Scholarship
-        date: Sep. 2023
-        awarder: SUSTech (top 10%; RMB 50,000 scholarship)
-
-      - title: Gold Medal, Chinese Chemistry Olympiad
-        date: Nov. 2022
-        awarder: Chinese Chemical Society (top 150 nationwide)
-
-    Skills:
-      - name: Programming and ML
-        keywords:
-          - Python
-          - PyTorch
-          - Linux
-          - Git
-
-      - name: Robotics
-        keywords:
-          - ROS
-          - real-robot VLA deployment
-          - camera calibration
-          - 3D vision
-          - point-cloud processing
-
-      - name: Languages
-        keywords:
-          - Chinese (native)
-          - "English (TOEFL iBT 100: R25, L25, S23, W27)"
+          - Led the House division by coordinating weekly training with instructors and
+            organizing two campus street dance performances, including rehearsal planning
+            and member coordination.

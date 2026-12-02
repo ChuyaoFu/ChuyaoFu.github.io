@@ -218,3 +218,178 @@ ul.timeline li::before {
      color: var(--global-text-color);
 }
 */
+
+// Full-width academic CV. Dates share the heading row, never the body column.
+.academic-cv {
+  font-size: 0.98rem;
+  line-height: 1.6;
+
+  .cv-header {
+    margin-bottom: 1.4rem;
+  }
+  .cv-heading-row,
+  .cv-entry-heading {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.4rem 1.5rem;
+  }
+  .post-title {
+    margin-bottom: 0.35rem;
+  }
+  .cv-name {
+    font-size: 1.15rem;
+    margin: 0;
+    font-weight: 500;
+  }
+  .cv-download {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    flex-shrink: 0;
+    padding: 0.45rem 0.8rem;
+    border: 1px solid var(--global-divider-color);
+    border-radius: 4px;
+    font-size: 0.85rem;
+  }
+  .cv-contact {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem 1.2rem;
+    margin-top: 0.65rem;
+    font-size: 0.9rem;
+  }
+  .cv-navigation {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.3rem 1.2rem;
+    border-block: 1px solid var(--global-divider-color);
+    padding: 0.8rem 0;
+    margin-bottom: 2rem;
+    font-size: 0.82rem;
+  }
+  .cv-navigation a {
+    color: var(--global-text-color-light);
+  }
+  .cv-navigation a:hover {
+    color: var(--global-theme-color);
+  }
+  .cv-section {
+    margin-bottom: 2.2rem;
+    scroll-margin-top: 90px;
+  }
+  .cv-section h2 {
+    font-size: 1.35rem;
+    font-weight: 500;
+    margin: 0 0 1.1rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 1px solid var(--global-divider-color);
+  }
+  .cv-entry + .cv-entry {
+    margin-top: 1.35rem;
+  }
+  .cv-entry h3 {
+    font-size: 1rem;
+    line-height: 1.5;
+    font-weight: 600;
+    margin: 0;
+    min-width: 0;
+  }
+  .cv-entry h3 a {
+    color: var(--global-text-color);
+  }
+  .cv-entry h3 a:hover {
+    color: var(--global-theme-color);
+  }
+  .cv-date {
+    color: var(--global-text-color);
+    opacity: 0.7;
+    font-weight: 400;
+    flex-shrink: 0;
+    font-size: 0.83rem;
+    white-space: nowrap;
+    margin: 0.15rem 0 0;
+  }
+  .cv-affiliation {
+    margin: 0.15rem 0 0;
+  }
+  .cv-summary {
+    color: var(--global-text-color-light);
+    font-size: 0.9rem;
+    margin-top: 0.2rem;
+  }
+  .cv-summary p,
+  .cv-highlights p {
+    margin: 0;
+  }
+  .cv-authors {
+    color: var(--global-text-color);
+    line-height: 1.55;
+  }
+  .cv-contribution {
+    font-size: 0.78rem;
+    color: var(--global-text-color-light);
+    margin: 0.15rem 0 0;
+  }
+  .cv-publication-meta {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 0.2rem 0.8rem;
+    font-size: 0.88rem;
+    margin-top: 0.2rem;
+  }
+  .cv-publication-meta a {
+    font-size: 0.82rem;
+  }
+  .cv-highlights {
+    padding-left: 1.2rem;
+    margin: 0.5rem 0 0;
+  }
+  .cv-highlights li + li {
+    margin-top: 0.35rem;
+  }
+  .cv-skills {
+    margin: 0;
+  }
+  .cv-skills > div {
+    display: grid;
+    grid-template-columns: 7rem minmax(0, 1fr);
+    gap: 1rem;
+    margin-bottom: 0.4rem;
+  }
+  .cv-skills dt {
+    font-weight: 600;
+  }
+  .cv-skills dd {
+    margin: 0;
+  }
+
+  @media (max-width: 767px) {
+    .cv-entry-heading {
+      flex-direction: column;
+      gap: 0.1rem;
+    }
+    .cv-date {
+      margin: 0;
+    }
+    .cv-navigation {
+      gap: 0.4rem 1rem;
+    }
+    .cv-section h2 {
+      font-size: 1.25rem;
+    }
+    .cv-section {
+      margin-bottom: 1.8rem;
+    }
+    .cv-skills > div {
+      grid-template-columns: 1fr;
+      gap: 0;
+    }
+  }
+  @media (max-width: 380px) {
+    .cv-heading-row {
+      flex-wrap: wrap;
+    }
+  }
+}

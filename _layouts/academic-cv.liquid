@@ -1,0 +1,113 @@
+---
+layout: default
+---
+{% assign cv = site.data.cv.cv %}
+<div class="post academic-cv">
+  <header class="post-header cv-header">
+    <div class="cv-heading-row">
+      <div>
+        <h1 class="post-title">{{ page.title }}</h1>
+        <p class="cv-name">{{ cv.name }}</p>
+      </div>
+      {% if page.cv_pdf %}
+        <a class="cv-download" href="{{ page.cv_pdf | relative_url | bust_file_cache }}" target="_blank" rel="noopener noreferrer">
+          <i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Download PDF
+        </a>
+      {% endif %}
+    </div>
+    <div class="cv-contact">
+      <a href="mailto:{{ cv.email }}">{{ cv.email }}</a>
+      <a href="{{ cv.website }}">Website</a>
+      {% for profile in cv.social_networks %}
+        <a href="{{ profile.url }}">{{ profile.network }}</a>
+      {% endfor %}
+    </div>
+  </header>
+
+  <nav class="cv-navigation" aria-label="CV sections">
+    {% for section in cv.sections %}
+      <a href="#{{ section[0] | slugify }}">{{ section[0] }}</a>
+    {% endfor %}
+  </nav>
+
+  <article>
+    {% for section in cv.sections %}
+      {% assign section_title = section[0] %}
+      <section class="cv-section" id="{{ section_title | slugify }}" aria-labelledby="{{ section_title | slugify }}-heading">
+        <h2 id="{{ section_title | slugify }}-heading">{{ section_title }}</h2>
+        {% if section_title == 'Skills' %}
+          <dl class="cv-skills">
+            {% for entry in section[1] %}
+              <div>
+                <dt>{{ entry.name }}</dt>
+                <dd>{{ entry.keywords | join: ', ' }}</dd>
+              </div>
+            {% endfor %}
+          </dl>
+        {% else %}
+          {% for entry in section[1] %}
+            <div class="cv-entry">
+              <div class="cv-entry-heading">
+                <h3>
+                  {% if section_title == 'Education' %}
+                    {{ entry.institution }}
+                  {% elsif section_title == 'Research Internships' %}
+                    {{ entry.company }}
+                  {% else %}
+                    {% assign title = entry.title | default: entry.position %}
+                    {% if entry.url -%}
+                      <a href="{{ entry.url }}">{{ title }}</a>
+                    {%- else -%}
+                      {{- title -}}
+                    {%- endif %}
+                  {% endif %}
+                </h3>
+                {% if entry.start_date %}
+                  <p class="cv-date">{{ entry.start_date }} – {{ entry.end_date }}</p>
+                {% elsif entry.date %}
+                  <p class="cv-date">{{ entry.date }}</p>
+                {% endif %}
+              </div>
+              {% if section_title == 'Education' %}
+                <p class="cv-affiliation">{{ entry.studyType }}</p>
+              {% elsif section_title == 'Research Internships' %}
+                <p class="cv-affiliation">{{ entry.position }} · {{ entry.location }}</p>
+              {% elsif entry.company %}
+                <p class="cv-affiliation">{{ entry.company }}</p>
+              {% elsif entry.awarder %}
+                <p class="cv-affiliation">{{ entry.awarder }}</p>
+              {% endif %}
+              {% if entry.summary %}
+                <div class="cv-summary{% if section_title == 'Publications and Preprints' %} cv-authors{% endif %}">
+                  {{ entry.summary | markdownify }}
+                </div>
+              {% endif %}
+              {% if entry.contribution %}
+                <p class="cv-contribution">{{ entry.contribution }}</p>
+              {% endif %}
+              {% if entry.publisher %}
+                <div class="cv-publication-meta">
+                  <span>{{ entry.publisher }}</span>
+                  {% if entry.links %}
+                    {% for link in entry.links -%}
+                      <a href="{{ link.url }}">{{ link.label }}</a>
+                    {%- endfor %}
+                  {% elsif entry.url %}
+                    <a href="{{ entry.url }}">Paper</a>
+                  {% endif %}
+                </div>
+              {% endif %}
+              {% if entry.highlights %}
+                <ul class="cv-highlights">
+                  {% for highlight in entry.highlights %}
+                    <li>{{ highlight | markdownify }}</li>
+                  {% endfor %}
+                </ul>
+              {% endif %}
+            </div>
+          {% endfor %}
+        {% endif %}
+      </section>
+    {% endfor %}
+  </article>
+</div>
