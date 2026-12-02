@@ -16,12 +16,12 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/publications/";
           },
-        },{id: "nav-industry-experience",
-          title: "Industry Experience",
-          description: "Industry research experience in embodied AI, VLA systems, and world models.",
+        },{id: "nav-blog",
+          title: "Blog",
+          description: "Research notes, ideas, and reflections.",
           section: "Navigation",
           handler: () => {
-            window.location.href = "/projects/";
+            window.location.href = "/blog/";
           },
         },{id: "nav-cv",
           title: "CV",
@@ -45,22 +45,7 @@ ninja.data = [{
           section: "News",},{id: "news-excited-to-share-cléo-from-robot-use-to-robot-dev-agents-enabling-fast-precise-and-reactive-robot-manipulation-with-zero-task-specific-human-demonstrations",
           title: 'Excited to share Cléo: From Robot-Use to Robot-Dev Agents, enabling fast, precise, and...',
           description: "",
-          section: "News",},{id: "projects-awesome-representation-for-world-models",
-          title: 'Awesome Representation for World Models',
-          description: "A collaborative survey and open-source knowledge base on representations for world models.",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/1_project/";
-            },},{id: "projects-human-robot-tabletop-curling",
-          title: 'Human–Robot Tabletop Curling',
-          description: "A real-robot demo that applies a physical world model to interactive gameplay against a human.",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/4_tabletop_curling/";
-            },},{id: "projects-robobrain-x0",
-          title: 'RoboBrain-X0',
-          description: "A cross-embodiment vision-language-action model trained across heterogeneous robot platforms.",
-          section: "Projects",handler: () => {
-              window.location.href = "/projects/8_robobrain_x0/";
-            },},{
+          section: "News",},{
         id: 'social-email',
         title: 'email',
         section: 'Socials',
