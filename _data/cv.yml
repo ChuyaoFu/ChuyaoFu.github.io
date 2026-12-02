@@ -90,7 +90,6 @@ cv:
 
     Industry Experience:
       - company: Muka Robotics
-        company_url: https://chuyaofu.github.io/projects/#muka
         position: Research Intern
         location: Beijing
         start_date: Jul. 2026
@@ -100,7 +99,6 @@ cv:
           - "Built a physical world model demo in which a robot observes, predicts, and plays tabletop curling against a human."
 
       - company: XtalPi
-        company_url: https://chuyaofu.github.io/projects/#xtalpi
         position: Research Intern, Future Chemistry Department
         location: Shenzhen
         start_date: Mar. 2026
@@ -108,16 +106,6 @@ cv:
         highlights:
           - "Trained and deployed VLA policies, including LingBot-VLA, π0, and π0.5, for robot manipulation in laboratory-automation settings."
           - "Integrated perception, policy inference, and control on real robot platforms; conducted iterative evaluation and ablations to diagnose deployment failures."
-
-      - company: Beijing Academy of Artificial Intelligence
-        company_url: https://chuyaofu.github.io/projects/#baai
-        position: Research Intern, Embodied Multimodal Large Models Research Center
-        location: Beijing
-        start_date: Jun. 2025
-        end_date: Sep. 2025
-        highlights:
-          - "Processed large-scale embodied datasets, including AgiBot-World and DROID, for VLA pretraining; implemented action normalization, tokenization, and structured training-data conversion."
-          - "Reproduced representative VLA reinforcement-learning and robot-policy post-training frameworks; contributed to **FORCE** and the cross-embodiment **RoboBrain-X0** project."
 
     Selected Projects:
       - company: Open-Source Literature Curation
